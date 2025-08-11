@@ -1,2 +1,3 @@
-# rkive-releases
-This public repository hosts automatic update files for RKive desktop application.
+This repository hosts automatic update files for RKive desktop application.
+
+For more information, visit www.rdrive.io
